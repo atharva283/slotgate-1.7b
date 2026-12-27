@@ -17,4 +17,7 @@ wandb/
 .env
 .DS_Store
 hammer_native.json
+LAUNCH_POSTS.md
+MODEL_CARD.md
+
 
